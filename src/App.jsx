@@ -168,6 +168,7 @@ const ESTADO_STYLE = {
   "Recién llegado": { bg: "#0B3D91", fg: "#fff" },
   "Disponible": { bg: "rgba(255,255,255,0.14)", fg: "#fff" },
   "Reservado": { bg: "#C98A1A", fg: "#fff" },
+  "Nuevo precio": { bg: "#C0392B", fg: "#fff" },
   "Vendido": { bg: "#3A3A3A", fg: "#fff" },
 };
 
