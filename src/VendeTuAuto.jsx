@@ -5,7 +5,7 @@ import { Banknote, Handshake, ClipboardCheck, Clock, ShieldCheck, FileText, Wren
    El formulario arma un mensaje y abre WhatsApp de Rossmann con los datos listos,
    para que el cliente lo envíe y adjunte fotos en el mismo chat. */
 
-const WHATSAPP_NUM = "56983097794";
+const WHATSAPP_NUM = "56994870009";
 
 const F = {
   cond: "'Barlow Condensed', sans-serif",
@@ -227,7 +227,7 @@ export default function VendeTuAuto({ C, Eyebrow, Reveal, Button }) {
               <h3 style={{ fontFamily: F.cond, fontSize: 26, textTransform: "uppercase", color: C.black, margin: "0 0 8px" }}>¡Listo! Te llevamos a WhatsApp</h3>
               <p style={{ fontFamily: F.sans, color: C.steel, fontSize: 14.5, lineHeight: 1.6, maxWidth: 480, margin: "0 auto" }}>
                 Envía el mensaje y adjunta las fotos de tu auto. Te respondemos con la oferta dentro de 24 horas hábiles.
-                Si WhatsApp no se abrió, escríbenos al +56 9 8309 7794.
+                Si WhatsApp no se abrió, escríbenos al +56 9 9487 0009.
               </p>
               <div style={{ display: "flex", justifyContent: "center", gap: 10, marginTop: 18, color: C.steel, fontFamily: F.sans, fontSize: 13 }}>
                 <Camera size={16} /> Tip: 4–6 fotos con buena luz bastan para una primera oferta.

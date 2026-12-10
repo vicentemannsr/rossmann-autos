@@ -661,7 +661,7 @@ function VehicleDetail({ v, go }) {
 }
 
 /* ---------- Page: Contacto ---------- */
-const WHATSAPP_NUM = "56983097794";
+const WHATSAPP_NUM = "56994870009";
 const INSTAGRAM_URL = "https://www.instagram.com/rossmannautos/";
 const DIRECCION = "Av. Raúl Labbe 12650, Of. 302, Lo Barnechea, Santiago";
 const MAPS_DIRECTIONS_URL = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(DIRECCION)}`;
@@ -694,7 +694,7 @@ function Contacto() {
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             {[
               { icon: MapPin, t: "Dirección", v: DIRECCION, href: MAPS_DIRECTIONS_URL },
-              { icon: Phone, t: "Teléfono", v: "+56 9 8309 7794", href: `tel:+${WHATSAPP_NUM}` },
+              { icon: Phone, t: "Teléfono", v: "+56 9 9487 0009", href: `tel:+${WHATSAPP_NUM}` },
               { icon: Mail, t: "Email", v: "rossmannautos@gmail.com", href: "mailto:rossmannautos@gmail.com" },
               { icon: Instagram, t: "Instagram", v: "@rossmannautos", href: INSTAGRAM_URL },
             ].map((it, i) => (
@@ -727,7 +727,7 @@ function Contacto() {
               <div style={{ textAlign: "center", padding: "30px 0" }}>
                 <ShieldCheck size={36} color={C.blueBright} style={{ margin: "0 auto 14px" }} />
                 <h3 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontSize: 22, textTransform: "uppercase", color: C.black, margin: "0 0 6px" }}>Te llevamos a WhatsApp</h3>
-                <p style={{ fontFamily: "'Inter', sans-serif", color: C.steel, fontSize: 14 }}>Si no se abrió automáticamente, escríbenos al +56 9 8309 7794.</p>
+                <p style={{ fontFamily: "'Inter', sans-serif", color: C.steel, fontSize: 14 }}>Si no se abrió automáticamente, escríbenos al +56 9 9487 0009.</p>
               </div>
             ) : (
               <>
@@ -838,7 +838,7 @@ function Footer({ go }) {
           </div>
           <p style={{ fontFamily: "'Inter', sans-serif", color: "rgba(255,255,255,0.45)", fontSize: 13, maxWidth: 280, lineHeight: 1.7 }}>
             Av. Raúl Labbe 12650, Of. 302, Lo Barnechea, Santiago.<br />
-            <a href="tel:+56983097794" style={{ color: "rgba(255,255,255,0.45)", textDecoration: "none" }}>+56 9 8309 7794</a><br />
+            <a href="tel:+56994870009" style={{ color: "rgba(255,255,255,0.45)", textDecoration: "none" }}>+56 9 9487 0009</a><br />
             <a href="mailto:rossmannautos@gmail.com" style={{ color: "rgba(255,255,255,0.45)", textDecoration: "none" }}>rossmannautos@gmail.com</a>
           </p>
           <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 6, fontFamily: "'Inter', sans-serif", fontSize: 13.5, fontWeight: 600, color: C.white, textDecoration: "none" }}>
